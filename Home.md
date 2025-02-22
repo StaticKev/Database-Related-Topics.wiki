@@ -1,0 +1,2 @@
+# Welcome
+This repository consists of my summaries, which delve into various database-related topics. It covers best practices, insights, and recent tech updates on related subjects. It will also include sample projects to help gain a better understanding of certain topics. Resources and accessible documentation used in this repository will also be included in the lowest section of the page. **Please note, that it's a summary!** My thoughts and conclusions are ___. 
