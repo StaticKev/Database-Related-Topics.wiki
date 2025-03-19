@@ -4,6 +4,6 @@ This repository consists of my summaries, which delve into various database-rela
 ~StaticKev 
 
 # Repository Overview
-- [Code](https://github.com/StaticKev/Database-Related-Topics) - Stores multiple sample projects and datasets.
+- [Code](https://github.com/StaticKev/Database-Related-Topics) - Stores sample projects and datasets.
 - [Issues](https://github.com/StaticKev/Database-Related-Topics/issues) - Feel free to post problems and case studies here! Discussion is allowed in this section.
 - [Wiki](https://github.com/StaticKev/Database-Related-Topics/wiki) - Summaries are stored here. 
